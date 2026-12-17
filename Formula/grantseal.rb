@@ -1,28 +1,32 @@
 class Grantseal < Formula
   desc "Zero-dependency offline licensing protocol and CLI built on Ed25519"
   homepage "https://github.com/soulteary/grantseal"
-  version "1.1.3"
+  version "1.3.0"
   license "Apache-2.0"
 
   on_macos do
     depends_on macos: :ventura
 
-    if Hardware::CPU.arm?
-      url "https://github.com/soulteary/grantseal/releases/download/v1.1.3/grantseal_1.1.3_darwin_arm64.tar.gz"
-      sha256 "56430cd2ed1c2225994a3b7980b2de97c0b52ab9af1657fe347c4d64f798c9d0"
-    else
-      url "https://github.com/soulteary/grantseal/releases/download/v1.1.3/grantseal_1.1.3_darwin_amd64.tar.gz"
-      sha256 "e750ead91f76db560856961191f5a09ce5ff1f88728ee7f86166e27c4dbb2f42"
+    on_arm do
+      url "https://github.com/soulteary/grantseal/releases/download/v1.3.0/grantseal_1.3.0_darwin_arm64.tar.gz"
+      sha256 "0c7c04b1c1c752a134a0ae01b2aa4dd4ad800acdf1f05464a9d8e5ca75022e47"
+    end
+
+    on_intel do
+      url "https://github.com/soulteary/grantseal/releases/download/v1.3.0/grantseal_1.3.0_darwin_amd64.tar.gz"
+      sha256 "8bffb894c6b4d3163386ca01f417a96056afade48214844f92b7f13df6714cae"
     end
   end
 
   on_linux do
-    if Hardware::CPU.arm?
-      url "https://github.com/soulteary/grantseal/releases/download/v1.1.3/grantseal_1.1.3_linux_arm64.tar.gz"
-      sha256 "1a2d70bed4ee1ad6a805f1e8b89b0562477f5ee29256e2598dff9be988a8860a"
-    else
-      url "https://github.com/soulteary/grantseal/releases/download/v1.1.3/grantseal_1.1.3_linux_amd64.tar.gz"
-      sha256 "043ac03f189a337dad555821553d1622680c903f3cff4ca8d32fa730b337f19d"
+    on_arm do
+      url "https://github.com/soulteary/grantseal/releases/download/v1.3.0/grantseal_1.3.0_linux_arm64.tar.gz"
+      sha256 "308e5fdd63dfab40784570bfcf7cfbcfab4f40143a438a6798be7af3e0e884fa"
+    end
+
+    on_intel do
+      url "https://github.com/soulteary/grantseal/releases/download/v1.3.0/grantseal_1.3.0_linux_amd64.tar.gz"
+      sha256 "54efb2ff3b98530cf76f6ca1def17c48c1c829fa6939b761813a678ab194a137"
     end
   end
 
