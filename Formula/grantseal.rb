@@ -1,32 +1,32 @@
 class Grantseal < Formula
-  desc "Offline licensing CLI with Ed25519 and opt-in post-quantum signatures"
+  desc "Offline licensing CLI with ML-DSA-65 signatures by default"
   homepage "https://github.com/soulteary/grantseal"
-  version "1.5.0"
+  version "2.0.0"
   license "Apache-2.0"
 
   on_macos do
     depends_on macos: :ventura
 
     on_arm do
-      url "https://github.com/soulteary/grantseal/releases/download/v1.5.0/grantseal_1.5.0_darwin_arm64.tar.gz"
-      sha256 "e40bb142e49ab898cdf879de14c2e3e3d236a496ef071b82d70d9e379a570992"
+      url "https://github.com/soulteary/grantseal/releases/download/v2.0.0/grantseal_2.0.0_darwin_arm64.tar.gz"
+      sha256 "92dfd1db86c294ba83363259ef493b5282eb2296d736bfaa3d8309ca51a600f1"
     end
 
     on_intel do
-      url "https://github.com/soulteary/grantseal/releases/download/v1.5.0/grantseal_1.5.0_darwin_amd64.tar.gz"
-      sha256 "7f0492f7432d636b38276eaf9eca72863fa3e0c14855e1a3d37bc46da92785b4"
+      url "https://github.com/soulteary/grantseal/releases/download/v2.0.0/grantseal_2.0.0_darwin_amd64.tar.gz"
+      sha256 "264f72b9ba8e0e667439c07813ccf3b179b8d11c401b418f2696be72cbd15308"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/soulteary/grantseal/releases/download/v1.5.0/grantseal_1.5.0_linux_arm64.tar.gz"
-      sha256 "7a1755ae1f5e63294bcc6397316ac1378d34b612465f303869409541dc9891ba"
+      url "https://github.com/soulteary/grantseal/releases/download/v2.0.0/grantseal_2.0.0_linux_arm64.tar.gz"
+      sha256 "b15aa85f80a0f0f054bdf1e6813b244e1bd33d91ce8f3a9312de273b5085f4ec"
     end
 
     on_intel do
-      url "https://github.com/soulteary/grantseal/releases/download/v1.5.0/grantseal_1.5.0_linux_amd64.tar.gz"
-      sha256 "7838ccbf693bfb3fea19cfe805451fa0cfe347d2e6c201756fbc3fe5d90cb16d"
+      url "https://github.com/soulteary/grantseal/releases/download/v2.0.0/grantseal_2.0.0_linux_amd64.tar.gz"
+      sha256 "b45dd61bb4d9c73299486292944d1bce406c2b317dffddd61f4c51abaaba3a79"
     end
   end
 
